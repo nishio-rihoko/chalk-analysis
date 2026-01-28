@@ -1,0 +1,8 @@
+{
+  "name": "chalk-analysis",
+  "version": "1.0.0",
+  "description": "Chalk dependency analysis for ORT Server",
+  "dependencies": {
+    "chalk": "5.4.1"
+  }
+}
